@@ -1,0 +1,18 @@
+# Generated offline bundle is larger than GitHub's standard per-file limit.
+/zuyu_learning_app.html
+
+# Local archives, downloaded dictionary payloads, and development caches.
+/_archive/
+/dictionary-cache/
+/__pycache__/
+/audio/
+
+# Local visual audit outputs.
+/audit-preview.png
+/browser-audit.json
+/dictionary-check.png
+/motion-preview.png
+/preview.png
+/siwkolan-preview.jpg
+
+*.py[cod]
