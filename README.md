@@ -1,6 +1,17 @@
-# Siwkolan Amis Learning
+<div align="center">
+
+# 🦌 Siwkolan Amis Learning
 
 **Learn vocabulary through listening, practice, and a small adventure.**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-C99500?style=flat&logo=javascript&logoColor=white)
+![Python 3](https://img.shields.io/badge/Python-3-3776AB?style=flat&logo=python&logoColor=white)
+![Learning Audio](https://img.shields.io/badge/Learning-Audio-B96B20?style=flat)
+![Mode Offline](https://img.shields.io/badge/Mode-Offline-238636?style=flat)
+
+</div>
+
+---
 
 An offline learning app for **秀姑巒阿美語 (Siwkolan Amis)**, with a Traditional Chinese interface. Follow an adventure map, listen to dictionary recordings, complete short lessons, and return to words that need more practice.
 
